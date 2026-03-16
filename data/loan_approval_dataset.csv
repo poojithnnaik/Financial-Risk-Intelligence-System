@@ -1,0 +1,1001 @@
+applicant_income,loan_amount,loan_term_months,credit_history,employment_years,existing_debt,num_dependents,education,self_employed,property_area,loan_approved
+141958,60284,60,1,12,24338,2,Graduate,0,Urban,1
+35795,62043,60,1,3,12748,2,Not Graduate,0,Semiurban,0
+20860,40547,60,1,6,21097,3,Not Graduate,1,Urban,0
+123694,32532,12,1,10,3092,2,Graduate,0,Urban,1
+148106,39349,48,1,3,22692,0,Graduate,0,Semiurban,1
+139879,50445,60,1,14,23862,4,Not Graduate,0,Urban,1
+130268,10713,12,0,0,24860,0,Not Graduate,0,Rural,0
+96820,61178,48,1,2,13971,4,Not Graduate,0,Urban,1
+74886,54407,24,0,13,14616,3,Graduate,1,Urban,1
+26265,75340,12,1,5,4933,2,Graduate,1,Semiurban,1
+102386,55990,36,0,17,4926,2,Graduate,0,Semiurban,1
+148214,70545,12,1,0,25763,2,Not Graduate,1,Urban,1
+57194,63141,12,0,5,3969,4,Graduate,0,Semiurban,1
+107498,28793,48,1,5,35733,2,Not Graduate,0,Rural,1
+132727,61570,24,1,15,4319,0,Graduate,0,Rural,1
+146324,42892,36,0,4,41743,2,Graduate,0,Semiurban,1
+64131,6015,60,0,16,39876,3,Graduate,0,Urban,1
+80263,66813,60,1,9,41909,0,Not Graduate,1,Rural,1
+36023,32712,12,1,17,20323,2,Not Graduate,0,Rural,0
+61090,13415,48,1,6,16428,2,Not Graduate,0,Urban,1
+87221,67292,48,1,2,34578,1,Not Graduate,0,Semiurban,1
+84820,28833,60,0,12,20950,4,Graduate,1,Rural,1
+20769,9158,36,1,14,43041,0,Not Graduate,0,Urban,1
+79735,67680,24,1,19,41789,1,Graduate,0,Urban,1
+82955,25309,36,1,18,18293,3,Not Graduate,0,Rural,1
+84925,11970,24,1,2,6364,4,Not Graduate,0,Semiurban,1
+141637,77474,60,1,3,35349,0,Graduate,0,Rural,1
+87969,51540,24,1,4,691,2,Graduate,0,Urban,1
+25311,25384,48,0,0,30062,0,Not Graduate,0,Rural,0
+123355,23017,12,1,3,931,2,Not Graduate,0,Semiurban,1
+124724,13702,12,1,11,45896,4,Graduate,1,Urban,1
+103104,5384,60,1,9,31730,2,Graduate,0,Semiurban,1
+73707,5404,48,0,19,14226,3,Graduate,0,Rural,1
+105305,45943,36,0,12,13861,2,Graduate,1,Rural,1
+48693,52926,48,1,13,31301,3,Graduate,0,Semiurban,1
+91932,34189,12,1,4,48243,4,Not Graduate,1,Rural,1
+147723,17763,12,1,3,22766,4,Not Graduate,0,Semiurban,1
+113016,23384,48,1,13,36174,0,Not Graduate,0,Rural,1
+126970,65100,48,0,9,41107,3,Not Graduate,0,Semiurban,1
+45658,14860,12,1,16,17695,3,Graduate,1,Semiurban,1
+104478,55612,36,1,9,41347,1,Graduate,0,Urban,1
+142537,28574,60,1,6,3121,1,Graduate,0,Urban,1
+38431,28524,60,0,15,18257,1,Not Graduate,1,Semiurban,0
+22747,74172,48,1,0,28164,2,Graduate,0,Rural,0
+143855,15916,60,0,16,25491,1,Graduate,0,Rural,1
+79150,9809,12,1,8,23165,3,Not Graduate,0,Rural,1
+85725,37201,12,0,5,48714,2,Not Graduate,0,Semiurban,0
+149981,58330,48,1,18,3748,4,Not Graduate,0,Semiurban,1
+104654,18456,48,1,12,33045,0,Graduate,0,Semiurban,1
+55773,61397,48,1,2,26553,1,Graduate,0,Semiurban,1
+139346,43765,36,1,6,44331,4,Not Graduate,0,Urban,1
+87435,39816,60,1,8,30497,3,Not Graduate,1,Semiurban,1
+76886,50106,48,1,4,31308,0,Graduate,1,Rural,1
+86803,58932,24,1,9,39560,4,Not Graduate,0,Urban,1
+51551,22100,24,1,16,46686,0,Graduate,1,Rural,1
+136216,62091,12,1,11,10374,1,Not Graduate,0,Semiurban,1
+31394,26949,60,1,15,4675,3,Not Graduate,0,Urban,1
+89092,75080,48,1,2,1170,0,Not Graduate,0,Semiurban,1
+23890,42744,24,1,8,41449,4,Graduate,0,Urban,1
+61606,50543,60,1,14,43485,1,Graduate,0,Rural,1
+116276,41187,12,0,4,12450,1,Not Graduate,1,Semiurban,1
+145768,12239,36,0,12,10680,4,Graduate,0,Semiurban,1
+100038,19489,60,1,13,10068,4,Not Graduate,1,Urban,1
+107313,63017,60,0,19,35230,0,Not Graduate,0,Urban,1
+30627,66877,36,1,14,46418,2,Graduate,0,Semiurban,1
+28792,48125,60,1,15,26206,1,Graduate,0,Urban,1
+128859,54922,12,1,12,287,0,Graduate,0,Semiurban,1
+128557,37049,12,0,16,22337,4,Graduate,0,Urban,1
+93969,42131,36,1,7,20666,0,Not Graduate,0,Rural,1
+63001,47944,48,1,1,1161,4,Graduate,0,Urban,1
+96552,78963,24,1,4,49281,3,Graduate,0,Rural,1
+43897,29285,48,0,5,35131,4,Not Graduate,0,Urban,0
+88148,42626,60,1,11,24535,4,Not Graduate,0,Urban,1
+141729,47808,24,1,17,32528,4,Not Graduate,1,Semiurban,1
+144243,58871,36,1,0,38751,2,Not Graduate,0,Urban,1
+140923,24198,36,1,16,16527,4,Graduate,0,Urban,1
+140174,24758,24,1,10,40975,1,Graduate,1,Rural,1
+43483,20254,12,1,9,23853,1,Not Graduate,0,Urban,1
+144358,49238,24,1,18,14758,0,Not Graduate,0,Semiurban,1
+68555,6252,60,1,13,244,2,Graduate,1,Rural,1
+145436,44764,12,1,9,3178,0,Graduate,0,Semiurban,1
+37159,42441,36,1,14,31831,1,Graduate,0,Semiurban,1
+130510,58682,24,1,18,2176,1,Graduate,0,Semiurban,1
+126530,64494,48,1,3,37770,3,Graduate,1,Semiurban,1
+100077,70215,48,1,1,33654,4,Not Graduate,1,Rural,1
+55920,11949,60,1,8,26627,1,Not Graduate,0,Urban,1
+112067,60393,48,1,9,46489,0,Not Graduate,0,Semiurban,1
+87121,78553,24,1,10,44910,0,Not Graduate,0,Rural,1
+89479,11941,24,1,13,24881,4,Graduate,0,Semiurban,1
+109475,30934,48,1,6,35422,4,Not Graduate,0,Urban,1
+39457,28386,24,1,14,11984,3,Graduate,0,Rural,1
+86557,66886,60,0,18,23776,2,Graduate,1,Rural,1
+97189,58413,12,1,14,17755,0,Graduate,1,Urban,1
+129109,61800,60,0,7,7135,4,Graduate,0,Rural,1
+98953,47318,60,1,10,320,0,Graduate,0,Urban,1
+72995,75173,24,0,8,37422,4,Graduate,0,Rural,0
+60757,75390,12,1,14,28635,1,Graduate,0,Rural,1
+29692,57329,24,0,0,21684,0,Not Graduate,0,Urban,0
+65758,48088,36,1,0,23238,1,Graduate,1,Urban,1
+149425,44811,24,1,18,21889,0,Not Graduate,0,Rural,1
+92409,60479,24,0,2,30313,2,Not Graduate,0,Rural,0
+91211,24963,24,1,9,32535,3,Graduate,0,Urban,1
+85697,60123,12,0,7,48899,1,Graduate,0,Urban,0
+57065,78477,24,0,14,10770,4,Not Graduate,0,Rural,1
+112093,19388,12,1,9,39321,2,Not Graduate,0,Rural,1
+119299,10569,48,1,0,20426,0,Not Graduate,0,Rural,1
+149293,74836,36,1,17,44327,1,Not Graduate,1,Urban,1
+52606,41586,12,1,1,41777,0,Graduate,0,Rural,1
+147791,17015,48,1,18,46250,0,Graduate,0,Semiurban,1
+31534,50002,12,0,12,7498,0,Graduate,0,Urban,0
+114663,11254,12,1,0,39404,3,Not Graduate,0,Rural,1
+60397,22144,36,1,1,40130,3,Graduate,0,Urban,1
+146678,29214,60,1,15,16395,4,Not Graduate,0,Semiurban,1
+111387,76774,60,1,14,49346,1,Graduate,0,Urban,1
+21016,11090,12,1,12,2537,2,Not Graduate,0,Rural,1
+109789,16637,24,1,15,19226,2,Graduate,0,Semiurban,1
+75591,27415,48,1,16,15216,2,Graduate,0,Semiurban,1
+109812,29071,24,1,6,18613,0,Not Graduate,1,Rural,1
+43247,63243,24,1,16,3009,3,Not Graduate,0,Rural,1
+44300,46240,12,1,6,24368,1,Not Graduate,0,Rural,0
+94065,38434,12,0,12,29327,0,Not Graduate,0,Urban,1
+102798,74724,12,0,4,14209,3,Not Graduate,0,Urban,1
+29268,33732,12,1,16,48443,3,Graduate,1,Urban,1
+106807,16314,60,1,2,15029,1,Not Graduate,0,Rural,1
+32185,28954,12,1,6,2077,1,Graduate,1,Rural,1
+83704,62108,60,1,16,13907,1,Graduate,1,Urban,1
+106779,41668,60,1,6,36635,0,Graduate,0,Semiurban,1
+59099,28061,12,1,0,48920,4,Graduate,0,Urban,1
+28571,44749,36,1,16,4873,1,Graduate,0,Semiurban,1
+143372,21907,48,1,16,8635,4,Not Graduate,1,Rural,1
+125512,23777,24,1,10,33065,0,Not Graduate,0,Rural,1
+58044,56745,60,1,2,45863,4,Graduate,0,Urban,1
+71214,28624,48,1,14,41804,2,Graduate,0,Urban,1
+81228,28321,36,1,10,33783,4,Not Graduate,0,Rural,1
+134752,15488,24,1,15,34152,1,Not Graduate,0,Urban,1
+68984,27574,24,0,8,41513,0,Graduate,0,Rural,1
+60774,10240,60,1,0,29092,1,Not Graduate,0,Rural,1
+22568,48221,12,1,15,17653,2,Not Graduate,1,Semiurban,0
+140151,15478,36,1,8,32463,1,Not Graduate,0,Urban,1
+82592,60645,60,1,18,34028,1,Graduate,0,Rural,1
+87563,24262,36,1,11,40469,1,Not Graduate,0,Urban,1
+22695,57796,12,1,18,20947,3,Graduate,0,Semiurban,1
+144375,9432,12,1,8,29978,2,Graduate,0,Semiurban,1
+68190,69291,60,0,6,22056,1,Graduate,0,Urban,1
+25258,64399,12,1,13,29007,1,Graduate,0,Urban,1
+107538,55428,48,1,18,43169,1,Graduate,0,Rural,1
+59504,5302,24,1,18,48287,0,Not Graduate,0,Semiurban,1
+53159,5055,60,1,1,44632,3,Graduate,0,Semiurban,1
+33986,13717,36,1,8,48449,0,Graduate,0,Semiurban,1
+81858,33699,48,1,12,5543,3,Graduate,0,Urban,1
+149312,78686,60,1,14,21067,1,Not Graduate,0,Rural,1
+32666,72661,12,0,2,45256,2,Not Graduate,0,Urban,0
+58660,49247,12,1,10,25097,4,Not Graduate,0,Urban,1
+23561,21748,12,0,13,42847,4,Not Graduate,0,Urban,0
+46854,9621,12,1,7,43512,1,Not Graduate,1,Rural,1
+84505,20034,36,1,17,3809,0,Not Graduate,1,Urban,1
+124488,10126,48,0,18,22191,2,Not Graduate,0,Semiurban,1
+72251,10122,24,1,15,21267,3,Graduate,0,Semiurban,1
+42662,23030,36,1,1,7206,1,Graduate,1,Semiurban,1
+28392,60658,36,1,7,21057,2,Not Graduate,0,Rural,0
+50535,43638,24,1,5,28992,2,Graduate,0,Urban,1
+98603,72067,24,1,11,46514,3,Graduate,1,Rural,1
+133569,39674,12,1,14,15995,2,Not Graduate,0,Urban,1
+72256,40854,36,1,7,48803,0,Graduate,0,Semiurban,1
+109135,51271,60,1,3,44439,0,Graduate,0,Urban,1
+147478,78688,24,1,14,13210,0,Not Graduate,0,Urban,1
+55222,43518,24,1,19,17793,2,Graduate,0,Urban,1
+97373,15267,48,1,16,26270,0,Not Graduate,0,Rural,1
+99575,6062,60,0,12,5197,3,Not Graduate,0,Urban,1
+143684,55448,60,1,17,48321,2,Graduate,0,Urban,1
+116354,11229,24,1,1,7452,4,Graduate,0,Urban,1
+104651,61793,12,0,12,41486,2,Graduate,0,Rural,1
+83335,52915,48,1,12,14859,3,Not Graduate,0,Rural,1
+30965,9632,60,1,14,27236,4,Not Graduate,0,Rural,1
+44538,8596,24,1,19,31899,2,Not Graduate,0,Urban,1
+128066,11168,60,1,9,32083,0,Graduate,1,Semiurban,1
+90592,12561,48,1,2,2172,1,Graduate,0,Semiurban,1
+118018,78794,48,0,18,45926,1,Not Graduate,0,Semiurban,1
+133252,31734,36,1,2,16663,0,Graduate,0,Urban,1
+28110,11371,24,1,13,27540,1,Graduate,0,Semiurban,1
+99309,31069,48,1,7,19053,1,Not Graduate,0,Semiurban,1
+47266,17910,36,1,3,11085,0,Not Graduate,0,Semiurban,1
+72992,78479,36,1,19,30564,0,Graduate,0,Urban,1
+102948,28275,60,1,10,24209,2,Not Graduate,0,Semiurban,1
+142073,77274,60,1,10,3981,2,Graduate,1,Semiurban,1
+118806,65004,36,1,10,21153,0,Not Graduate,1,Urban,1
+26910,67981,60,1,1,5247,3,Not Graduate,0,Rural,0
+130989,59553,48,1,16,10553,1,Not Graduate,0,Semiurban,1
+110982,53447,12,1,8,20811,2,Graduate,0,Rural,1
+141626,39529,48,1,1,29845,1,Graduate,0,Semiurban,1
+139176,22260,36,0,14,6135,4,Not Graduate,0,Urban,1
+20206,8812,36,0,15,5573,0,Not Graduate,0,Rural,0
+107054,33024,48,0,3,13731,3,Not Graduate,1,Rural,0
+107897,63656,60,0,7,7189,4,Graduate,0,Rural,1
+142409,32285,60,1,8,14541,4,Not Graduate,0,Rural,1
+43419,6605,36,1,4,43646,4,Not Graduate,0,Semiurban,1
+70636,76158,24,1,15,11087,0,Not Graduate,0,Semiurban,1
+142546,77303,60,1,12,46435,2,Not Graduate,0,Rural,1
+134238,32139,48,1,6,2776,0,Graduate,0,Semiurban,1
+70015,61138,60,1,19,42079,2,Graduate,1,Rural,1
+137478,18918,48,1,16,27564,4,Not Graduate,0,Rural,1
+142096,32446,36,1,2,28835,4,Graduate,0,Urban,1
+127059,18046,60,1,4,7697,3,Graduate,1,Rural,1
+74268,29818,48,0,18,14629,2,Graduate,0,Semiurban,1
+130687,9324,36,1,11,8386,4,Not Graduate,0,Rural,1
+107939,14111,24,1,6,17046,1,Graduate,0,Urban,1
+38141,43110,48,1,8,8044,3,Graduate,0,Semiurban,1
+100356,21389,24,1,5,9615,0,Graduate,0,Urban,1
+125878,46427,24,1,16,47802,3,Not Graduate,0,Urban,1
+91910,33746,12,1,15,5060,1,Not Graduate,1,Rural,1
+76044,5117,60,0,2,10900,2,Graduate,0,Urban,1
+87214,18234,48,1,3,5581,0,Graduate,0,Urban,1
+137930,58441,24,1,9,34782,0,Not Graduate,0,Semiurban,1
+139324,5846,12,1,4,20173,2,Not Graduate,0,Urban,1
+53827,15954,36,0,9,12997,3,Graduate,0,Rural,1
+75820,51514,48,1,11,43403,4,Graduate,0,Rural,1
+82623,11469,24,1,9,46416,3,Not Graduate,0,Rural,1
+101734,35105,60,1,12,7148,1,Not Graduate,0,Urban,1
+95450,47101,12,1,10,18748,4,Graduate,1,Semiurban,1
+113426,69323,24,1,15,14022,3,Not Graduate,0,Rural,1
+137845,63067,60,1,7,20013,2,Graduate,0,Urban,1
+42299,54376,24,1,7,38687,1,Graduate,1,Rural,1
+63585,50587,48,1,7,15886,1,Graduate,0,Rural,1
+129225,41976,48,0,12,25256,1,Not Graduate,0,Semiurban,1
+84044,72584,48,1,1,30005,4,Graduate,1,Rural,1
+62557,47533,12,0,11,6638,0,Graduate,0,Semiurban,1
+69080,6828,48,1,9,37419,4,Not Graduate,0,Urban,1
+129556,6917,60,0,11,33377,3,Not Graduate,0,Rural,1
+22693,25618,24,1,10,40708,0,Graduate,0,Urban,1
+115003,37254,36,1,14,43116,3,Graduate,0,Urban,1
+115259,52362,60,1,15,36634,0,Not Graduate,0,Urban,1
+132235,25128,60,0,16,16755,4,Not Graduate,0,Rural,1
+89163,64383,48,1,1,23382,1,Not Graduate,0,Semiurban,1
+45939,70545,12,0,17,49767,2,Graduate,0,Rural,0
+68925,14865,24,1,11,22394,1,Graduate,0,Urban,1
+62941,7219,12,1,18,2253,4,Graduate,1,Semiurban,1
+41834,44809,24,1,17,37710,0,Not Graduate,0,Urban,0
+38047,10287,24,1,16,45098,1,Graduate,1,Semiurban,1
+46105,39387,12,1,5,864,4,Not Graduate,0,Rural,1
+95766,13512,60,0,14,34036,3,Graduate,0,Semiurban,1
+35707,6342,24,1,2,40222,2,Not Graduate,0,Rural,0
+41976,68076,12,1,5,13666,1,Graduate,0,Urban,1
+64262,24216,24,1,2,20955,0,Graduate,0,Semiurban,1
+145117,31614,36,0,0,45138,3,Not Graduate,0,Urban,0
+43776,41258,60,1,12,37997,4,Not Graduate,0,Semiurban,0
+50080,47078,48,1,13,16309,2,Graduate,0,Rural,1
+148376,17219,24,1,12,4054,0,Not Graduate,0,Semiurban,1
+86842,5235,36,1,3,935,4,Not Graduate,0,Semiurban,1
+81373,47929,48,1,6,44940,4,Graduate,0,Rural,1
+26776,72444,48,0,9,22778,1,Not Graduate,0,Rural,0
+112787,13567,24,0,6,43298,1,Graduate,0,Rural,1
+147948,75792,12,1,14,48328,0,Graduate,0,Semiurban,1
+75016,70441,24,1,14,48924,4,Not Graduate,0,Urban,1
+29474,78698,36,1,3,16709,1,Not Graduate,1,Semiurban,0
+125830,10415,48,1,5,9726,2,Graduate,0,Semiurban,1
+78053,41159,24,0,19,40542,2,Graduate,0,Urban,0
+41959,48925,12,0,4,20245,4,Graduate,0,Rural,0
+25530,10951,24,1,19,34753,1,Graduate,1,Semiurban,1
+114856,13007,60,1,11,14252,0,Graduate,0,Urban,1
+139101,46832,12,1,0,21316,0,Graduate,1,Rural,1
+23748,63596,36,1,7,37371,0,Not Graduate,0,Rural,0
+117504,35523,48,1,0,19162,2,Not Graduate,0,Semiurban,1
+118098,20524,24,0,4,15960,1,Not Graduate,1,Rural,1
+33545,24282,12,1,5,30791,1,Graduate,0,Rural,1
+147659,28930,60,0,2,42230,2,Not Graduate,0,Urban,0
+86199,5077,12,1,14,25216,0,Graduate,0,Urban,1
+54766,25611,60,1,4,32467,0,Graduate,1,Rural,1
+93530,21984,36,1,13,46934,4,Not Graduate,0,Urban,1
+113557,19060,48,1,17,7754,3,Graduate,0,Rural,1
+81087,48303,36,1,15,47014,1,Graduate,0,Semiurban,1
+115839,64207,24,1,5,4078,1,Graduate,0,Urban,1
+136183,34287,12,1,13,12853,1,Graduate,1,Rural,1
+88840,44711,60,0,7,4042,3,Graduate,0,Rural,1
+138451,16954,60,1,6,49052,4,Graduate,0,Urban,1
+74384,78340,12,0,7,14389,3,Not Graduate,1,Urban,1
+71005,77101,12,0,12,30425,0,Graduate,0,Semiurban,0
+66576,76520,24,1,5,2575,0,Graduate,0,Rural,1
+59353,23574,36,1,17,39522,1,Graduate,0,Semiurban,1
+82003,14184,60,1,1,28179,2,Graduate,0,Semiurban,1
+103211,24096,24,1,7,34754,1,Not Graduate,0,Semiurban,1
+72733,72728,36,1,10,18624,2,Not Graduate,0,Urban,1
+85318,39016,24,0,0,20350,3,Graduate,0,Semiurban,0
+129953,16246,60,1,5,26681,0,Graduate,0,Urban,1
+109474,50558,12,1,15,23988,2,Graduate,1,Urban,1
+43664,23381,12,1,19,15470,3,Not Graduate,0,Semiurban,1
+87172,41455,36,1,11,24704,0,Not Graduate,0,Semiurban,1
+105616,9018,48,1,10,38736,2,Not Graduate,0,Rural,1
+145879,16302,36,0,9,29377,1,Not Graduate,1,Semiurban,1
+113264,72506,48,1,2,28572,1,Graduate,0,Rural,1
+135386,46157,24,1,12,7493,1,Not Graduate,0,Semiurban,1
+46736,59917,24,1,2,4103,3,Not Graduate,0,Semiurban,0
+114209,29519,60,1,14,34844,1,Graduate,0,Semiurban,1
+123041,61819,48,1,15,2994,4,Graduate,0,Semiurban,1
+132859,76324,60,0,12,3744,0,Not Graduate,0,Rural,1
+132181,10408,12,1,16,47234,3,Not Graduate,0,Rural,1
+20854,64379,48,1,2,47291,1,Not Graduate,1,Semiurban,0
+110084,30053,36,0,19,27332,0,Not Graduate,0,Semiurban,1
+58623,14446,12,1,10,5594,2,Graduate,0,Rural,1
+27392,5922,12,1,18,40299,1,Graduate,0,Urban,1
+75680,56356,36,1,10,7371,0,Not Graduate,0,Urban,1
+146354,15789,12,1,15,47315,4,Not Graduate,0,Urban,1
+66717,71656,48,1,2,18028,2,Not Graduate,0,Rural,1
+139937,49028,60,1,5,35912,4,Not Graduate,0,Rural,1
+107092,69484,12,1,13,13990,0,Not Graduate,0,Urban,1
+70859,37154,48,1,17,46851,4,Graduate,0,Urban,1
+145657,7336,24,1,16,16626,0,Graduate,0,Semiurban,1
+124095,72779,48,0,3,20469,0,Graduate,0,Rural,0
+46309,24029,60,1,14,40722,4,Not Graduate,0,Rural,1
+107455,64201,48,1,10,40037,0,Not Graduate,0,Urban,1
+83734,37265,36,1,2,7130,1,Graduate,0,Urban,1
+90467,48872,60,0,2,6828,0,Graduate,0,Rural,0
+72662,51197,24,1,15,41612,3,Not Graduate,1,Semiurban,1
+118506,60180,36,1,4,46988,0,Graduate,0,Urban,1
+129751,28710,48,1,9,39099,3,Not Graduate,0,Rural,1
+138906,34486,60,1,18,46165,0,Not Graduate,0,Rural,1
+32688,76907,24,0,3,17883,0,Graduate,0,Semiurban,0
+45342,76895,36,1,18,43059,4,Graduate,0,Semiurban,1
+57157,69435,24,1,10,18542,1,Graduate,1,Urban,1
+87863,45631,48,0,1,42932,1,Not Graduate,0,Urban,0
+126308,25103,24,1,9,10450,2,Not Graduate,1,Urban,1
+72083,69772,12,1,10,20423,4,Graduate,1,Rural,1
+126081,19382,36,0,19,2035,4,Not Graduate,0,Urban,1
+85733,8756,24,1,15,44231,1,Not Graduate,0,Rural,1
+109045,25609,48,1,18,40745,4,Not Graduate,0,Urban,1
+54698,21478,48,1,10,17241,1,Graduate,0,Semiurban,1
+130078,44666,24,0,13,23154,4,Not Graduate,1,Semiurban,1
+100623,76315,48,1,1,25625,0,Graduate,0,Rural,1
+42671,19153,60,1,4,44950,1,Graduate,1,Semiurban,1
+45184,17999,60,1,4,33066,1,Not Graduate,0,Rural,1
+113384,60318,60,1,18,33691,3,Graduate,1,Rural,1
+62107,5814,12,1,11,13331,4,Not Graduate,1,Semiurban,1
+106202,7443,24,1,17,20690,4,Graduate,0,Rural,1
+129893,78319,12,1,3,19183,1,Graduate,0,Semiurban,1
+71663,22368,48,1,16,39346,0,Not Graduate,0,Urban,1
+35708,20328,12,1,9,4875,0,Graduate,1,Urban,1
+111906,61942,48,1,19,12254,0,Graduate,1,Semiurban,1
+69811,32306,48,1,5,28621,4,Graduate,0,Semiurban,1
+22811,44915,36,1,13,10905,3,Not Graduate,0,Semiurban,0
+76250,42219,60,1,10,46121,1,Not Graduate,0,Semiurban,1
+132547,69644,48,1,10,15882,2,Graduate,1,Urban,1
+92082,65279,36,1,17,19041,3,Graduate,0,Rural,1
+144249,58028,60,1,17,29098,2,Graduate,1,Rural,1
+54754,5126,48,1,10,42431,3,Not Graduate,0,Urban,1
+115742,57329,48,1,11,33709,0,Not Graduate,0,Rural,1
+126642,32632,12,1,4,34675,4,Graduate,0,Urban,1
+31411,70310,12,0,8,4837,2,Not Graduate,0,Rural,0
+22911,60176,60,0,8,46448,3,Not Graduate,0,Semiurban,0
+87270,49327,48,1,9,24489,4,Not Graduate,0,Semiurban,1
+103763,73904,24,1,18,17627,2,Not Graduate,0,Semiurban,1
+28680,8797,12,1,0,5696,1,Graduate,0,Urban,1
+104896,52882,60,1,6,48994,3,Not Graduate,0,Urban,1
+103879,18718,48,1,3,13543,1,Not Graduate,0,Rural,1
+91295,39560,48,0,0,12615,0,Graduate,1,Rural,0
+108614,27116,24,1,14,1466,1,Graduate,0,Rural,1
+120689,41244,60,1,7,30771,1,Not Graduate,1,Urban,1
+31111,6645,48,1,11,18350,3,Not Graduate,0,Rural,1
+57504,52523,12,1,17,375,0,Graduate,0,Semiurban,1
+21802,24256,24,1,14,33030,1,Graduate,0,Rural,1
+28155,58173,60,0,16,20746,4,Graduate,0,Semiurban,0
+93656,42430,24,1,13,22886,2,Not Graduate,0,Urban,1
+59384,44282,12,1,13,44348,1,Not Graduate,0,Semiurban,1
+132561,68374,60,1,17,42904,0,Graduate,0,Semiurban,1
+67254,73244,24,1,19,32651,1,Not Graduate,0,Semiurban,1
+41918,16694,36,1,17,7833,2,Graduate,0,Urban,1
+105981,61264,12,1,15,1893,0,Not Graduate,0,Urban,1
+80713,62545,12,1,0,30573,3,Graduate,0,Urban,1
+50306,44224,12,1,10,31371,0,Graduate,0,Urban,1
+36646,18224,36,1,14,40874,3,Not Graduate,0,Rural,1
+66843,45738,36,1,11,11826,0,Not Graduate,0,Urban,1
+140975,30150,48,1,7,34420,2,Not Graduate,0,Semiurban,1
+116601,68731,24,1,19,21924,2,Not Graduate,1,Urban,1
+110735,54688,48,0,5,33367,0,Not Graduate,1,Rural,1
+127512,78509,24,0,2,21199,1,Not Graduate,0,Rural,0
+36371,13577,36,0,12,25868,2,Graduate,0,Rural,0
+97371,13070,36,1,12,8792,3,Not Graduate,0,Semiurban,1
+131472,13666,48,1,1,20597,3,Graduate,0,Urban,1
+22049,62761,60,0,4,36405,4,Graduate,0,Urban,0
+51616,41368,48,0,16,32696,3,Not Graduate,0,Urban,0
+123727,11783,24,1,5,43123,4,Graduate,0,Semiurban,1
+132893,46914,48,1,1,15989,0,Graduate,0,Semiurban,1
+146603,75507,12,1,3,28931,0,Not Graduate,0,Rural,1
+40932,72526,24,1,10,9290,0,Not Graduate,0,Rural,1
+137796,75835,24,1,7,38367,1,Not Graduate,0,Urban,1
+49855,50765,60,0,11,14342,1,Graduate,0,Semiurban,0
+81434,24956,36,1,7,24941,4,Not Graduate,0,Semiurban,1
+92694,51240,24,1,10,13945,3,Not Graduate,0,Urban,1
+63016,42148,36,1,19,10762,3,Not Graduate,0,Urban,1
+27400,9757,48,1,7,30133,0,Not Graduate,0,Rural,1
+137858,24097,12,0,7,47080,2,Graduate,0,Rural,1
+62642,15395,60,1,16,40150,1,Not Graduate,1,Rural,1
+35151,21241,36,1,19,27052,1,Graduate,0,Urban,1
+71407,32696,24,1,19,41750,0,Not Graduate,1,Urban,1
+86690,75480,36,1,15,19953,1,Graduate,0,Rural,1
+24499,51163,24,1,13,40475,0,Graduate,0,Rural,1
+26295,24816,36,0,10,17130,4,Graduate,0,Semiurban,0
+140885,54840,24,0,6,31086,3,Not Graduate,0,Semiurban,1
+146071,57853,48,1,15,4633,2,Graduate,0,Rural,1
+79040,29917,24,1,12,17304,3,Not Graduate,0,Rural,1
+32183,26566,24,0,14,42037,3,Not Graduate,0,Semiurban,0
+49299,67823,12,1,15,32284,4,Not Graduate,1,Rural,0
+32874,25806,24,1,8,46546,1,Not Graduate,0,Semiurban,1
+136336,6759,12,1,2,7008,2,Not Graduate,0,Semiurban,1
+52711,46949,60,0,18,48291,1,Graduate,0,Semiurban,0
+25539,7482,12,1,19,27405,3,Not Graduate,0,Urban,1
+127941,29442,48,1,4,36386,0,Graduate,1,Urban,1
+73351,38719,12,1,9,25373,3,Graduate,1,Rural,1
+81267,63066,60,1,16,20827,1,Graduate,1,Semiurban,1
+143133,7079,48,1,14,33040,3,Graduate,0,Urban,1
+68354,7717,36,1,7,13007,0,Graduate,0,Rural,1
+146063,64676,36,0,14,18157,4,Graduate,0,Rural,1
+22557,32952,12,1,13,32157,1,Graduate,1,Rural,1
+58360,47460,12,0,19,35315,3,Not Graduate,0,Rural,0
+102018,77847,60,1,6,35932,1,Graduate,0,Rural,1
+22200,23449,60,1,11,21164,4,Not Graduate,0,Semiurban,1
+132476,38536,24,1,16,14414,3,Graduate,0,Rural,1
+88497,69077,60,1,16,14327,3,Graduate,0,Semiurban,1
+66975,43258,24,0,9,48344,1,Graduate,0,Urban,0
+41357,53302,48,1,18,946,1,Graduate,1,Rural,1
+139121,33865,12,1,13,14693,0,Not Graduate,1,Urban,1
+97505,11645,48,1,10,27241,4,Not Graduate,0,Semiurban,1
+22869,43000,60,0,1,49658,0,Not Graduate,0,Semiurban,0
+146114,31737,48,1,17,30254,3,Graduate,1,Urban,1
+81135,16485,48,1,6,15540,1,Graduate,1,Rural,1
+70108,43565,48,1,11,6719,3,Graduate,0,Rural,1
+132296,30522,60,1,1,41203,3,Not Graduate,0,Urban,1
+114179,70155,48,1,19,25081,2,Graduate,0,Urban,1
+110272,60168,24,1,17,11350,2,Not Graduate,1,Urban,1
+58467,57487,60,1,5,36358,3,Not Graduate,0,Rural,1
+43328,17342,48,1,9,32021,1,Graduate,0,Rural,1
+139181,45806,60,1,19,42832,3,Graduate,0,Rural,1
+111412,53770,36,1,14,28369,2,Not Graduate,1,Urban,1
+106831,57603,24,1,4,31728,1,Not Graduate,0,Rural,1
+23987,31399,48,1,19,17576,3,Not Graduate,0,Semiurban,0
+78871,60106,36,0,2,29001,4,Graduate,0,Urban,0
+42399,35678,36,1,4,17848,4,Graduate,0,Rural,1
+148391,68230,60,1,7,390,3,Graduate,0,Urban,1
+66214,79055,36,1,7,21999,1,Graduate,0,Semiurban,1
+119522,61373,24,0,7,45436,3,Graduate,0,Semiurban,1
+106416,36480,24,1,11,11569,3,Graduate,1,Urban,1
+90271,73836,12,1,7,13029,2,Not Graduate,0,Urban,1
+64064,77258,24,1,10,22490,4,Not Graduate,0,Semiurban,1
+145615,44986,36,1,13,45875,2,Not Graduate,0,Urban,1
+90091,29160,24,1,7,35328,2,Graduate,0,Semiurban,1
+127450,69929,60,0,9,5867,3,Not Graduate,0,Semiurban,1
+60818,78506,12,0,6,15284,2,Graduate,1,Rural,1
+65525,39911,36,1,16,33979,4,Graduate,0,Urban,1
+39830,36821,12,1,3,9121,2,Not Graduate,0,Urban,0
+37429,65535,36,1,12,1539,4,Graduate,1,Rural,1
+26893,17175,60,1,3,25488,2,Not Graduate,0,Semiurban,0
+136381,59771,12,1,4,17027,4,Not Graduate,1,Urban,1
+99909,71358,48,1,3,8693,2,Graduate,0,Rural,1
+67333,22327,36,1,17,8921,2,Not Graduate,0,Rural,1
+23436,52057,48,1,5,10310,1,Not Graduate,0,Urban,0
+94290,11150,12,0,1,45512,4,Not Graduate,0,Rural,0
+96213,9425,48,1,10,30908,4,Not Graduate,0,Semiurban,1
+25895,21032,48,1,13,4386,4,Graduate,0,Rural,1
+39738,7198,12,0,4,32263,0,Not Graduate,0,Semiurban,0
+50746,65500,60,1,5,28412,2,Not Graduate,1,Semiurban,1
+69377,58394,48,1,9,17303,4,Not Graduate,0,Urban,1
+68404,25079,48,1,7,12242,0,Graduate,1,Rural,1
+74045,41220,60,1,13,47025,1,Not Graduate,0,Semiurban,1
+117888,46874,48,1,2,8947,4,Graduate,0,Semiurban,1
+149307,18859,48,1,11,46714,4,Not Graduate,0,Rural,1
+59790,55460,48,1,15,5930,0,Not Graduate,0,Semiurban,1
+127455,36419,24,1,16,38170,2,Not Graduate,1,Rural,1
+25600,13705,60,1,0,48785,1,Graduate,0,Urban,0
+114660,47880,48,0,9,507,4,Graduate,0,Semiurban,1
+113179,28236,60,0,9,1436,2,Graduate,0,Semiurban,1
+60764,20358,36,1,1,27151,1,Graduate,0,Rural,1
+94543,19596,36,1,8,11618,3,Graduate,0,Rural,1
+65714,38572,48,1,12,8750,3,Graduate,0,Rural,1
+76835,6279,60,1,15,16122,1,Not Graduate,0,Rural,1
+122946,68197,60,0,17,7354,0,Graduate,0,Semiurban,1
+148191,67516,60,1,18,44062,1,Not Graduate,0,Urban,1
+129616,12083,24,1,11,30979,1,Graduate,0,Urban,1
+125983,22771,36,0,7,20900,0,Graduate,0,Urban,1
+93744,34975,60,1,16,13840,0,Graduate,1,Urban,1
+76491,50648,60,0,14,37167,2,Not Graduate,0,Rural,0
+144123,53285,24,1,9,5037,2,Graduate,0,Semiurban,1
+38589,24063,24,1,14,28633,0,Graduate,0,Semiurban,1
+63484,72642,60,1,14,24495,3,Not Graduate,0,Semiurban,1
+102989,42599,12,1,6,15848,3,Not Graduate,1,Rural,1
+56212,56920,60,1,12,36483,1,Not Graduate,0,Semiurban,1
+63525,33529,60,1,16,47645,4,Not Graduate,0,Rural,1
+67202,40954,24,0,8,7837,1,Graduate,0,Semiurban,1
+52635,32856,24,1,7,34069,1,Not Graduate,0,Urban,1
+83208,7573,60,1,19,7370,4,Graduate,0,Rural,1
+53828,40367,60,1,17,6411,0,Graduate,0,Semiurban,1
+38711,65774,60,1,12,39133,3,Not Graduate,0,Urban,0
+23420,28752,24,0,15,30499,1,Graduate,0,Urban,0
+116752,60029,60,1,8,30225,4,Not Graduate,0,Urban,1
+20301,22685,60,1,11,48217,2,Graduate,0,Rural,1
+65236,56693,48,0,11,692,1,Not Graduate,0,Rural,1
+135294,60961,12,1,5,28926,3,Not Graduate,0,Semiurban,1
+137858,79532,36,0,18,34246,0,Not Graduate,0,Urban,1
+86235,61133,12,1,6,39164,1,Not Graduate,0,Semiurban,1
+74240,66268,48,1,2,8448,1,Not Graduate,0,Semiurban,1
+144019,43243,36,1,15,43390,4,Not Graduate,0,Urban,1
+85726,62384,60,1,17,49593,2,Graduate,1,Semiurban,1
+30492,36653,48,1,15,10073,2,Graduate,1,Rural,1
+135668,31657,60,1,6,35414,0,Graduate,0,Semiurban,1
+121279,44952,24,1,3,5209,3,Not Graduate,0,Urban,1
+26102,27180,48,1,7,6533,0,Graduate,0,Rural,1
+70336,6622,24,1,12,21061,1,Not Graduate,0,Rural,1
+138015,53756,48,0,12,7211,1,Graduate,0,Semiurban,1
+105314,45809,48,1,16,9927,2,Graduate,0,Semiurban,1
+143007,21725,24,1,16,11927,3,Not Graduate,1,Rural,1
+46641,66396,36,0,4,24594,4,Graduate,0,Semiurban,0
+54584,56226,12,1,5,9316,3,Graduate,0,Urban,1
+52745,34402,60,1,18,12177,1,Graduate,0,Semiurban,1
+140542,9263,48,0,12,10846,4,Not Graduate,0,Semiurban,1
+43093,51828,60,1,13,7933,3,Graduate,0,Rural,1
+86105,52924,24,1,3,38244,3,Not Graduate,0,Semiurban,0
+123746,79182,60,1,6,46621,4,Graduate,0,Semiurban,1
+120199,64052,24,0,7,40696,1,Graduate,0,Semiurban,1
+71885,16664,60,0,12,2080,3,Graduate,0,Urban,1
+56631,40737,12,1,5,6089,4,Graduate,0,Semiurban,1
+131217,34373,12,1,5,26123,1,Not Graduate,0,Urban,1
+92991,41397,12,1,2,7797,4,Graduate,0,Urban,1
+24014,43709,12,1,2,8346,4,Not Graduate,0,Urban,0
+31093,66120,12,0,12,19878,3,Not Graduate,1,Urban,0
+38070,24250,12,1,1,33672,1,Graduate,0,Rural,0
+55777,26172,24,1,15,17653,3,Graduate,1,Urban,1
+76958,16555,48,1,5,49556,0,Not Graduate,1,Semiurban,1
+102074,58276,60,1,7,42742,0,Not Graduate,0,Urban,1
+30729,62492,12,1,7,26140,1,Graduate,0,Semiurban,1
+119713,58002,24,1,5,1184,4,Graduate,1,Urban,1
+65017,77355,24,0,13,34493,3,Graduate,0,Rural,0
+86320,29762,24,1,2,44148,3,Graduate,0,Urban,1
+47751,16046,48,1,9,24846,1,Graduate,1,Urban,1
+126400,33769,60,1,2,45825,1,Not Graduate,0,Rural,1
+125864,58302,48,1,11,22195,0,Graduate,0,Urban,1
+98069,28150,36,1,16,5606,2,Graduate,0,Semiurban,1
+125647,73247,24,1,4,3956,1,Not Graduate,0,Urban,1
+125510,9853,36,0,19,16555,2,Graduate,0,Urban,1
+74748,26792,12,1,8,24849,1,Graduate,0,Urban,1
+25801,64129,12,1,19,18690,4,Not Graduate,0,Rural,0
+39190,79478,48,1,6,48849,4,Graduate,0,Urban,1
+69689,72298,60,1,3,26347,0,Not Graduate,0,Urban,1
+124290,36987,36,1,12,33189,0,Graduate,0,Semiurban,1
+70993,20850,60,0,12,38308,2,Graduate,0,Urban,1
+49592,17112,48,1,9,25785,1,Graduate,0,Urban,1
+30647,29058,12,1,17,49056,3,Not Graduate,0,Urban,1
+28716,50420,60,0,16,32698,0,Not Graduate,0,Urban,0
+108891,43890,60,1,19,15966,3,Not Graduate,1,Semiurban,1
+107545,71017,12,1,19,31097,3,Not Graduate,0,Semiurban,1
+137638,52304,36,0,12,15882,1,Graduate,0,Rural,1
+109912,37921,12,1,16,4675,2,Not Graduate,0,Urban,1
+130627,6524,60,1,3,41850,1,Not Graduate,1,Rural,1
+90316,20048,36,1,0,13009,0,Not Graduate,0,Rural,1
+146995,40111,36,1,0,27843,3,Graduate,0,Urban,1
+22368,42904,12,1,14,29793,1,Graduate,0,Semiurban,1
+97575,59912,60,1,12,39516,1,Not Graduate,0,Semiurban,1
+26655,39008,48,1,16,38871,1,Not Graduate,0,Urban,0
+126477,5060,60,1,7,17857,0,Graduate,0,Urban,1
+90031,79666,24,1,17,19627,2,Not Graduate,0,Semiurban,1
+96429,60337,48,1,12,18565,1,Not Graduate,1,Urban,1
+111083,18350,36,1,13,26025,0,Not Graduate,0,Urban,1
+107922,29354,48,1,7,27832,3,Not Graduate,0,Urban,1
+75766,50186,36,1,7,44116,4,Graduate,0,Semiurban,1
+144046,33145,36,1,14,9782,0,Graduate,1,Rural,1
+33403,39020,48,1,12,38650,4,Graduate,0,Rural,1
+52097,25581,36,1,6,22366,1,Not Graduate,1,Urban,1
+98657,28051,36,1,4,28557,1,Not Graduate,1,Semiurban,1
+140607,56474,24,0,16,5798,0,Graduate,0,Urban,1
+30966,74626,60,1,15,9627,4,Graduate,0,Semiurban,1
+144862,11960,60,1,1,41183,1,Graduate,0,Urban,1
+119157,40772,24,1,17,12466,3,Not Graduate,0,Semiurban,1
+138834,26520,48,1,16,42614,2,Graduate,0,Semiurban,1
+113848,54481,12,1,6,12720,2,Not Graduate,0,Rural,1
+72921,41408,12,0,12,41913,1,Not Graduate,1,Urban,0
+69726,62134,12,1,17,37292,4,Graduate,0,Rural,1
+146141,25491,24,1,13,6559,1,Graduate,1,Rural,1
+70300,6341,24,1,17,40388,4,Not Graduate,0,Semiurban,1
+42677,49623,36,1,12,19158,3,Graduate,0,Urban,1
+75609,5338,12,1,10,30916,4,Graduate,1,Semiurban,1
+116825,76431,48,1,15,22057,1,Not Graduate,0,Semiurban,1
+76661,17254,48,1,16,35892,3,Not Graduate,0,Semiurban,1
+51024,56860,12,1,7,41439,0,Not Graduate,0,Urban,1
+128211,16344,12,1,18,11706,2,Not Graduate,0,Urban,1
+90313,6750,12,1,19,12070,1,Not Graduate,0,Semiurban,1
+147813,59756,24,1,14,40902,1,Graduate,0,Urban,1
+73006,72957,24,1,8,924,1,Not Graduate,0,Semiurban,1
+115285,63053,24,1,19,26478,3,Not Graduate,1,Urban,1
+35338,75855,60,1,9,5506,0,Not Graduate,0,Urban,1
+88027,20896,48,1,11,46418,4,Graduate,1,Rural,1
+112772,60761,48,1,19,35163,0,Not Graduate,0,Semiurban,1
+133632,67552,36,1,0,24604,3,Not Graduate,0,Rural,1
+100135,32935,24,1,19,15310,1,Not Graduate,0,Rural,1
+39508,42641,60,1,8,8226,2,Graduate,0,Semiurban,1
+140379,34711,60,0,14,11781,1,Not Graduate,1,Semiurban,1
+23051,75342,48,1,0,5515,4,Not Graduate,0,Urban,0
+68747,17182,24,1,11,36133,2,Not Graduate,0,Semiurban,1
+134692,61276,36,1,2,16972,1,Graduate,0,Rural,1
+107142,24541,24,1,10,32092,2,Graduate,0,Rural,1
+107235,49813,12,1,1,11410,0,Graduate,1,Semiurban,1
+74021,42198,24,1,15,19522,3,Graduate,1,Rural,1
+86412,13820,12,0,8,9095,1,Not Graduate,0,Urban,1
+78335,29070,12,1,14,23047,4,Not Graduate,0,Rural,1
+76179,74768,36,1,11,20470,0,Graduate,0,Urban,1
+52093,16122,48,1,0,43129,1,Graduate,0,Rural,1
+89678,78543,24,1,12,8531,0,Not Graduate,1,Urban,1
+100738,46786,12,1,13,37038,4,Not Graduate,0,Urban,1
+59734,11737,24,0,7,22403,1,Graduate,0,Semiurban,1
+92615,41062,48,1,7,42674,4,Graduate,0,Urban,1
+93523,59237,48,1,11,29122,2,Graduate,1,Semiurban,1
+125103,56571,60,1,0,16940,4,Graduate,0,Rural,1
+114476,30510,48,1,10,29831,2,Not Graduate,0,Rural,1
+122769,24426,36,1,7,11279,1,Graduate,0,Rural,1
+37019,42265,12,1,9,38220,2,Graduate,0,Urban,1
+131721,22850,60,1,18,6477,1,Not Graduate,0,Rural,1
+103613,71150,36,1,10,17400,1,Not Graduate,0,Rural,1
+111794,79910,24,1,6,6470,3,Not Graduate,0,Semiurban,1
+106672,57375,12,1,10,2062,1,Not Graduate,0,Semiurban,1
+93847,40435,48,0,16,41798,2,Not Graduate,0,Rural,0
+102750,62132,12,1,0,19880,3,Graduate,0,Rural,1
+99634,7983,24,1,7,34581,3,Graduate,0,Urban,1
+48251,25662,60,1,5,44439,1,Graduate,0,Urban,1
+123481,28510,60,1,17,14308,4,Not Graduate,0,Rural,1
+132566,45998,60,1,5,26027,4,Graduate,0,Semiurban,1
+45945,61846,48,1,4,30720,3,Not Graduate,1,Rural,0
+110852,11640,36,0,12,35081,1,Graduate,0,Urban,1
+52217,49547,36,1,18,9706,4,Graduate,0,Semiurban,1
+28308,59620,12,1,7,9837,1,Not Graduate,0,Semiurban,1
+25949,20317,48,1,8,38599,1,Not Graduate,0,Urban,1
+71990,12564,60,1,16,36824,3,Graduate,0,Rural,1
+21150,32345,60,0,2,33073,3,Graduate,1,Rural,0
+109480,79859,24,1,18,47115,0,Graduate,0,Rural,1
+120235,79038,24,1,10,32088,4,Graduate,0,Urban,1
+94740,57393,60,1,16,28112,4,Graduate,0,Semiurban,1
+136352,71081,60,1,18,26299,4,Not Graduate,0,Urban,1
+86617,34430,48,1,1,34457,2,Not Graduate,0,Rural,1
+114841,32788,36,1,7,30063,1,Not Graduate,0,Urban,1
+36896,53543,24,1,18,3917,3,Not Graduate,0,Semiurban,1
+145729,18919,36,1,6,2936,4,Graduate,0,Urban,1
+66175,74346,48,0,16,36630,0,Graduate,1,Rural,0
+27805,44974,60,1,5,14506,4,Not Graduate,1,Semiurban,0
+25237,21371,36,0,18,28805,1,Graduate,0,Urban,0
+135247,50084,60,0,5,14318,1,Not Graduate,0,Urban,1
+40056,34629,60,1,1,48068,3,Graduate,1,Semiurban,0
+65543,56184,12,1,5,26026,2,Graduate,0,Semiurban,1
+76556,66916,36,1,4,27672,3,Graduate,0,Rural,1
+134548,78972,36,1,18,38417,4,Not Graduate,1,Semiurban,1
+131488,67187,60,1,19,27281,0,Not Graduate,1,Rural,1
+23343,17984,48,1,3,48442,3,Not Graduate,0,Urban,0
+33500,38039,12,1,16,28091,2,Not Graduate,0,Rural,0
+73222,63606,60,1,10,38328,3,Graduate,0,Urban,1
+49375,15616,24,1,3,48219,1,Graduate,0,Semiurban,0
+29662,55072,24,1,12,18610,4,Graduate,0,Urban,1
+36964,29574,12,1,19,1079,4,Graduate,0,Semiurban,1
+133429,8430,48,1,16,29850,4,Not Graduate,0,Urban,1
+141692,17676,60,1,8,46751,4,Graduate,0,Urban,1
+79638,15816,36,1,3,20590,4,Graduate,0,Urban,1
+93666,37733,12,1,13,30951,4,Graduate,0,Urban,1
+105067,7050,48,1,18,15327,0,Not Graduate,0,Rural,1
+138937,38933,36,1,2,12755,2,Not Graduate,0,Urban,1
+87215,29951,24,1,13,7235,4,Not Graduate,1,Rural,1
+89042,37413,24,1,7,17197,2,Graduate,0,Semiurban,1
+33284,39801,36,1,0,21473,4,Not Graduate,0,Semiurban,0
+92789,60619,12,1,9,2031,3,Graduate,1,Rural,1
+104664,37913,24,1,17,41282,4,Graduate,0,Semiurban,1
+113468,45600,60,1,15,41863,1,Graduate,0,Semiurban,1
+81389,62775,36,0,7,14287,0,Not Graduate,1,Urban,1
+29435,40400,36,1,0,38679,3,Not Graduate,0,Urban,0
+74340,9494,24,0,11,44463,3,Graduate,0,Urban,1
+64078,79691,12,1,7,32230,1,Graduate,0,Rural,1
+98832,48001,60,1,15,19037,4,Not Graduate,0,Rural,1
+71293,72364,12,1,17,27052,0,Not Graduate,1,Semiurban,1
+115981,50028,48,1,3,3340,3,Not Graduate,1,Urban,1
+98781,42573,48,1,5,40644,0,Graduate,0,Rural,1
+80403,5806,24,1,11,48664,3,Graduate,0,Rural,1
+49124,61638,24,0,8,45203,4,Graduate,0,Urban,0
+115435,34757,24,1,14,1141,3,Not Graduate,0,Rural,1
+63919,39636,48,0,15,25425,3,Not Graduate,0,Urban,1
+128761,53280,12,1,11,19281,2,Not Graduate,0,Semiurban,1
+141305,29262,12,1,13,42049,4,Graduate,0,Semiurban,1
+55247,67211,24,1,12,20425,1,Graduate,0,Semiurban,1
+141172,59842,60,1,1,34806,1,Not Graduate,0,Urban,1
+114758,61979,12,1,2,32113,4,Graduate,0,Rural,1
+111747,43197,48,1,9,4270,1,Not Graduate,0,Semiurban,1
+82752,46844,36,0,8,42814,4,Graduate,0,Semiurban,0
+76573,69754,36,0,19,4683,1,Not Graduate,0,Semiurban,1
+79101,39157,36,0,7,49646,2,Graduate,0,Rural,0
+122756,45042,60,1,9,39884,1,Graduate,0,Rural,1
+46646,66665,24,1,18,29809,3,Not Graduate,0,Urban,0
+124185,32376,48,1,2,34552,4,Not Graduate,1,Semiurban,1
+43049,60554,60,1,4,3786,0,Not Graduate,0,Rural,1
+99605,19199,48,1,2,21650,0,Not Graduate,0,Urban,1
+118116,55948,48,1,15,28706,4,Not Graduate,0,Semiurban,1
+117379,78781,24,1,16,9190,2,Graduate,0,Rural,1
+88385,77750,36,1,14,38196,1,Not Graduate,0,Rural,1
+146131,71262,24,1,2,39449,2,Not Graduate,1,Urban,1
+60158,51600,60,1,11,39661,0,Not Graduate,0,Semiurban,1
+85417,67483,60,1,8,29709,4,Graduate,1,Semiurban,1
+43289,23297,60,0,11,45429,4,Not Graduate,1,Rural,0
+130226,35448,24,1,14,14892,2,Not Graduate,0,Semiurban,1
+120793,31172,48,1,1,9643,2,Not Graduate,0,Urban,1
+29823,47874,48,1,17,9943,1,Graduate,0,Rural,1
+80160,12657,12,1,19,43240,3,Graduate,0,Rural,1
+61975,30425,60,0,11,45760,3,Not Graduate,0,Urban,0
+29540,31685,48,1,3,21042,1,Graduate,0,Rural,0
+36364,29578,12,1,15,43894,3,Not Graduate,0,Semiurban,1
+24611,33831,48,1,15,6869,0,Graduate,0,Semiurban,1
+47663,12906,60,1,0,40437,3,Not Graduate,0,Rural,0
+71991,66413,36,1,1,44306,1,Graduate,0,Urban,1
+77679,59028,60,1,2,42833,3,Not Graduate,0,Urban,0
+124182,12287,24,1,19,20918,4,Not Graduate,0,Semiurban,1
+50977,38660,48,1,16,28379,2,Graduate,0,Urban,1
+114704,65504,48,0,19,42939,0,Not Graduate,0,Rural,1
+69115,64720,24,1,0,25274,4,Not Graduate,1,Rural,1
+111007,39701,24,1,19,17696,4,Not Graduate,0,Semiurban,1
+108223,22674,36,1,5,2962,1,Not Graduate,0,Semiurban,1
+80890,28874,48,1,14,13851,2,Graduate,0,Semiurban,1
+86387,48642,48,1,13,45747,2,Not Graduate,0,Urban,1
+38071,70160,36,1,19,5296,0,Graduate,0,Rural,1
+79275,22602,12,1,14,14745,1,Graduate,0,Rural,1
+92369,30931,36,1,13,5730,0,Graduate,0,Rural,1
+31938,34192,60,1,4,13921,3,Graduate,0,Semiurban,1
+55195,51542,48,1,5,32894,4,Not Graduate,0,Rural,1
+111680,47520,24,1,16,5602,0,Not Graduate,0,Urban,1
+24000,69772,60,1,10,17575,4,Graduate,0,Urban,1
+90588,63762,48,0,15,19023,1,Not Graduate,0,Rural,1
+121042,55106,36,1,11,45349,3,Graduate,1,Semiurban,1
+113610,30559,60,1,14,15997,1,Not Graduate,0,Rural,1
+140420,38742,48,1,3,17750,3,Not Graduate,0,Urban,1
+123691,74669,12,1,17,41979,3,Not Graduate,0,Urban,1
+126306,26754,12,1,2,22837,4,Graduate,0,Urban,1
+117856,8972,24,0,7,14997,1,Graduate,1,Rural,1
+58304,75831,48,1,2,39439,1,Not Graduate,0,Urban,0
+131783,46873,12,0,7,23067,0,Graduate,0,Semiurban,1
+89449,14903,36,1,17,45039,1,Graduate,0,Rural,1
+102986,8020,48,1,9,20923,0,Not Graduate,0,Rural,1
+109643,46755,36,1,19,8876,2,Graduate,1,Urban,1
+40764,50648,36,1,16,2887,2,Not Graduate,0,Urban,1
+128940,14516,12,1,7,42422,2,Not Graduate,1,Semiurban,1
+106027,7396,48,1,10,36854,1,Not Graduate,0,Rural,1
+58494,24129,60,0,4,36948,1,Graduate,0,Urban,1
+23373,6591,12,1,12,2841,0,Not Graduate,0,Semiurban,1
+32161,16303,12,1,4,28756,3,Not Graduate,1,Urban,1
+117532,35561,48,1,12,6040,0,Graduate,0,Rural,1
+112658,76719,48,1,5,10304,2,Graduate,0,Urban,1
+143633,12314,36,1,4,30341,0,Graduate,1,Rural,1
+120386,24623,48,1,8,4758,3,Graduate,0,Urban,1
+47350,72675,36,0,15,17010,1,Not Graduate,0,Rural,0
+113008,70082,12,1,1,31658,0,Graduate,0,Semiurban,1
+114297,38130,24,1,0,49002,2,Graduate,0,Rural,1
+45351,56756,60,1,7,37782,2,Graduate,0,Semiurban,1
+108668,31292,12,1,18,1375,1,Graduate,0,Rural,1
+134585,74274,48,0,10,33949,0,Not Graduate,0,Semiurban,1
+35305,7469,60,1,11,22092,3,Graduate,0,Urban,1
+95353,58947,24,1,11,490,1,Not Graduate,0,Rural,1
+96797,27534,24,0,6,3729,0,Graduate,1,Urban,1
+85953,68620,36,0,12,5974,4,Not Graduate,0,Semiurban,1
+77458,53874,60,1,7,19680,2,Not Graduate,0,Rural,1
+127112,54708,36,1,8,18324,3,Graduate,0,Rural,1
+40358,79553,12,1,6,31334,3,Not Graduate,0,Urban,0
+23267,73344,60,1,14,21398,3,Graduate,0,Rural,1
+102745,54138,12,1,1,34650,2,Not Graduate,0,Rural,1
+109588,59302,36,1,19,21292,0,Not Graduate,0,Urban,1
+58513,52638,60,1,11,35755,1,Not Graduate,0,Rural,1
+46092,7719,36,1,0,38353,0,Graduate,0,Urban,0
+31338,27890,60,1,7,3159,1,Not Graduate,0,Urban,1
+20412,41509,36,1,4,32626,3,Graduate,0,Urban,1
+27543,47534,24,0,14,29351,0,Not Graduate,0,Urban,0
+125891,23787,36,1,0,37298,3,Not Graduate,0,Urban,1
+53496,53845,24,1,0,17065,4,Not Graduate,1,Semiurban,1
+80692,62932,36,1,9,21638,3,Not Graduate,0,Semiurban,1
+109084,38062,60,1,9,1073,3,Not Graduate,0,Urban,1
+112920,65461,60,1,14,46511,1,Not Graduate,0,Semiurban,1
+143555,71672,60,1,16,18771,4,Graduate,0,Semiurban,1
+64425,39832,48,0,5,35461,3,Graduate,0,Rural,0
+58756,36966,12,1,2,42330,3,Graduate,0,Urban,1
+38888,77545,60,1,12,29320,4,Not Graduate,0,Semiurban,0
+55735,17987,24,1,15,4340,4,Graduate,0,Rural,1
+67295,42311,60,0,7,34924,0,Not Graduate,0,Rural,0
+137474,36575,48,1,14,16184,1,Graduate,0,Urban,1
+134352,68852,24,1,16,40734,4,Graduate,0,Urban,1
+103042,6007,48,1,16,2580,4,Not Graduate,0,Rural,1
+105999,75981,24,1,12,40025,2,Not Graduate,0,Urban,1
+37955,52517,36,1,16,28967,4,Graduate,0,Urban,1
+57841,34257,12,1,5,2159,1,Graduate,0,Rural,1
+90640,47207,12,1,16,48940,3,Graduate,1,Rural,1
+85510,18281,48,1,15,13900,3,Graduate,1,Urban,1
+54911,66246,12,0,13,11440,3,Not Graduate,0,Semiurban,1
+79031,6435,48,1,12,14678,3,Graduate,0,Urban,1
+108726,31660,48,1,5,47204,2,Not Graduate,0,Semiurban,1
+27357,10084,48,1,2,12021,4,Not Graduate,0,Rural,0
+52479,18507,12,0,13,6772,3,Graduate,0,Semiurban,1
+81476,77595,48,1,13,1627,0,Not Graduate,0,Rural,1
+64811,50539,12,1,14,44432,3,Graduate,1,Urban,1
+56208,12491,48,0,7,8219,4,Not Graduate,0,Urban,1
+40150,55192,60,0,14,23464,3,Not Graduate,0,Rural,0
+91180,68888,48,0,12,30232,2,Graduate,0,Rural,1
+63286,78609,24,1,16,42481,1,Not Graduate,0,Rural,1
+132856,14077,48,0,2,8488,1,Not Graduate,0,Urban,0
+88450,25953,36,0,5,34949,4,Graduate,0,Urban,1
+41352,72889,48,1,4,44362,1,Not Graduate,0,Semiurban,0
+75069,28821,24,1,16,39932,1,Not Graduate,0,Rural,1
+131888,42567,24,0,1,18981,0,Graduate,1,Semiurban,0
+130448,29860,12,0,14,901,4,Graduate,0,Urban,1
+34397,26195,60,0,4,22444,4,Not Graduate,0,Semiurban,0
+61555,26427,48,1,19,42058,1,Not Graduate,0,Semiurban,1
+66959,32083,12,1,5,18061,1,Not Graduate,0,Urban,1
+20728,62372,60,0,5,2881,1,Graduate,0,Urban,0
+70517,49064,48,0,17,29863,2,Not Graduate,1,Rural,0
+139180,12813,36,1,17,45826,3,Not Graduate,0,Semiurban,1
+86234,36598,48,1,3,5622,2,Not Graduate,1,Urban,1
+59954,32082,24,1,16,1378,4,Not Graduate,0,Urban,1
+67280,34241,24,1,13,17632,0,Not Graduate,0,Semiurban,1
+99459,49569,36,1,13,28311,3,Not Graduate,1,Urban,1
+36779,16745,12,1,12,5650,0,Graduate,0,Rural,1
+83932,31029,60,1,6,45201,4,Graduate,0,Rural,1
+92936,18025,48,1,11,42224,4,Not Graduate,0,Semiurban,1
+44466,19288,24,1,14,7036,0,Not Graduate,0,Rural,1
+56939,11540,12,0,18,39255,0,Graduate,0,Urban,1
+89896,73878,36,1,10,22499,0,Graduate,1,Urban,1
+55270,46846,24,0,14,37016,4,Graduate,0,Urban,0
+79163,22482,36,1,11,4603,1,Not Graduate,0,Urban,1
+102637,28411,48,1,2,27773,0,Not Graduate,1,Semiurban,1
+71934,55975,60,1,16,19937,3,Not Graduate,0,Rural,1
+84895,65545,24,0,2,12632,4,Not Graduate,0,Rural,0
+52307,57307,24,1,18,30607,2,Graduate,0,Urban,1
+74098,8093,48,1,19,26337,2,Graduate,0,Semiurban,1
+80921,27042,12,1,3,220,3,Graduate,0,Urban,1
+25486,57930,60,1,2,46994,1,Graduate,1,Urban,0
+28335,49413,24,1,15,4818,0,Not Graduate,0,Semiurban,1
+106900,38756,60,1,11,7349,4,Not Graduate,0,Semiurban,1
+146020,58268,24,1,7,5618,0,Graduate,0,Urban,1
+141954,44214,60,1,16,27464,4,Graduate,0,Rural,1
+122795,33602,36,0,6,42624,2,Graduate,0,Urban,1
+109112,58331,24,1,10,37344,0,Graduate,0,Rural,1
+117203,53901,60,1,17,18255,3,Graduate,0,Rural,1
+31130,68416,12,1,0,24299,1,Not Graduate,1,Semiurban,0
+107508,37196,36,1,2,47975,3,Not Graduate,0,Semiurban,0
+125955,10626,36,1,3,1462,1,Graduate,0,Urban,1
+138324,12424,12,1,12,15905,0,Graduate,1,Rural,1
+80566,17857,60,1,5,24920,0,Graduate,0,Rural,1
+86703,24982,48,1,13,16252,1,Not Graduate,0,Urban,1
+47192,6980,12,1,4,41004,2,Not Graduate,0,Urban,1
+21062,53290,60,1,15,40581,4,Not Graduate,0,Urban,0
+104076,31431,12,1,14,34836,3,Graduate,0,Semiurban,1
+109780,31385,12,0,14,5753,3,Not Graduate,0,Urban,1
+41545,43158,24,1,3,40005,3,Graduate,0,Urban,0
+41689,28019,60,1,7,14175,0,Not Graduate,0,Rural,1
+31174,23639,48,1,15,6191,3,Not Graduate,0,Urban,1
+108461,26563,24,1,15,17898,4,Not Graduate,0,Rural,1
+146174,44341,12,1,3,18982,4,Graduate,0,Rural,1
+123033,10776,12,1,12,14622,1,Graduate,1,Semiurban,1
+29348,41444,12,0,12,1001,0,Not Graduate,1,Urban,0
+43714,73916,60,0,1,47645,4,Graduate,0,Urban,0
+58102,13711,60,0,2,43000,2,Graduate,0,Rural,0
+94460,79318,24,1,7,23283,0,Graduate,0,Semiurban,1
+122634,35707,48,0,14,21435,0,Graduate,0,Semiurban,1
+109930,44110,24,1,10,27223,4,Graduate,0,Urban,1
+26801,66788,36,1,8,37244,2,Graduate,0,Rural,1
+123150,43827,12,1,6,30024,1,Graduate,0,Urban,1
+92267,10655,12,1,12,49630,4,Not Graduate,0,Urban,1
+68136,49859,12,1,1,30734,2,Graduate,1,Urban,1
+43625,58625,24,1,7,515,0,Graduate,0,Urban,1
+102873,57098,24,1,6,45246,2,Not Graduate,0,Rural,1
+120843,20251,12,0,11,1191,0,Not Graduate,0,Semiurban,1
+92592,5526,24,1,18,32264,4,Not Graduate,0,Urban,1
+97052,73760,60,1,6,43628,4,Not Graduate,0,Urban,1
+64261,52837,60,0,9,46216,3,Graduate,0,Urban,0
+21542,16536,24,1,15,6297,3,Not Graduate,0,Urban,1
+41677,33541,12,1,2,27856,3,Not Graduate,0,Semiurban,0
+66732,56027,24,1,9,49423,4,Graduate,1,Semiurban,1
+70343,39531,24,1,5,8334,1,Graduate,1,Semiurban,1
+59081,13712,24,1,17,24162,4,Graduate,1,Semiurban,1
+82856,70455,36,0,17,6008,2,Not Graduate,0,Urban,1
+113105,79744,60,1,4,7987,4,Graduate,0,Rural,1
+108858,10109,48,1,6,30966,4,Not Graduate,0,Semiurban,1
+39065,54268,48,1,1,3332,0,Graduate,0,Semiurban,1
+144097,59615,36,1,10,787,0,Graduate,0,Urban,1
+103460,34759,24,1,12,38990,0,Not Graduate,1,Urban,1
+108092,65112,36,1,4,9873,4,Graduate,0,Urban,1
+146116,31589,36,1,5,17006,1,Graduate,0,Urban,1
+74693,35015,12,0,13,20225,2,Graduate,0,Rural,1
+46962,34009,60,1,11,36444,2,Graduate,1,Rural,1
+48295,67046,48,1,3,35340,1,Graduate,0,Semiurban,0
+33807,31143,24,0,5,39683,1,Not Graduate,1,Rural,0
+62348,11154,48,1,9,5033,2,Not Graduate,1,Semiurban,1
+46432,26804,48,1,17,7788,3,Graduate,1,Semiurban,1
+103285,46688,60,1,14,15689,0,Not Graduate,0,Rural,1
+126995,69288,48,0,7,44220,0,Not Graduate,0,Semiurban,1
+111792,56195,48,1,8,21598,2,Not Graduate,0,Urban,1
+77854,25581,36,1,4,37480,1,Graduate,0,Semiurban,1
+60262,57648,60,1,9,29703,3,Graduate,0,Urban,1
+57080,35087,12,0,19,66,2,Graduate,0,Rural,1
+21324,54930,24,1,5,48623,0,Not Graduate,1,Rural,0
+111267,37981,48,1,15,45246,4,Not Graduate,0,Semiurban,1
+144707,74298,24,1,2,7533,1,Graduate,1,Urban,1
+55909,51167,12,1,9,15103,4,Graduate,0,Semiurban,1
+109339,48408,24,1,10,4616,2,Not Graduate,0,Rural,1
+39870,44499,12,1,10,46045,0,Not Graduate,1,Semiurban,0
+54578,57269,36,0,16,38498,3,Graduate,0,Semiurban,0
+92124,43559,48,1,3,43492,4,Not Graduate,0,Urban,0
+137611,79319,12,0,3,11772,3,Not Graduate,0,Rural,0
+123605,53787,24,1,16,23849,0,Not Graduate,0,Semiurban,1
+46790,40488,48,0,8,49036,4,Not Graduate,0,Urban,0
+138874,79441,36,1,18,12940,3,Not Graduate,0,Semiurban,1
+45289,79663,48,1,4,16932,3,Not Graduate,0,Urban,1
+75129,27431,12,1,5,29769,4,Not Graduate,0,Urban,1
+113714,66681,36,0,2,24648,0,Graduate,0,Semiurban,0
+114246,68483,24,1,0,47411,3,Graduate,0,Rural,1
+35485,54153,36,1,19,32966,2,Not Graduate,0,Rural,0
+64482,11368,36,1,15,27777,4,Not Graduate,1,Urban,1
+106188,32424,60,1,10,32567,1,Not Graduate,0,Rural,1
+24748,50004,36,1,12,49723,1,Graduate,0,Urban,1
+106769,61985,36,1,9,17174,0,Graduate,0,Rural,1
+29435,55069,48,1,2,42598,2,Not Graduate,1,Semiurban,0
+23709,57326,24,1,8,13798,3,Graduate,0,Rural,1
+143961,28398,48,1,11,17558,1,Not Graduate,0,Urban,1
+50355,55861,48,1,13,44237,0,Not Graduate,0,Urban,1
+75771,73577,12,0,0,178,2,Not Graduate,0,Rural,0
+77799,70641,48,0,17,20470,2,Not Graduate,0,Semiurban,1
+33116,14078,60,0,16,17118,0,Not Graduate,0,Urban,0
+45470,30003,60,1,8,22616,0,Not Graduate,0,Urban,0
+62344,67768,12,1,8,798,3,Not Graduate,1,Urban,1
+62918,56047,24,1,9,7601,0,Graduate,0,Urban,1
+72224,76626,24,1,18,25363,3,Not Graduate,0,Urban,1
+59298,62660,48,0,14,2795,3,Graduate,0,Semiurban,1
+128492,54786,48,1,4,31926,4,Not Graduate,1,Rural,1
+100219,6925,48,1,14,45264,2,Not Graduate,1,Semiurban,1
+81629,31015,24,1,19,37356,2,Graduate,0,Semiurban,1
+86040,38320,36,0,1,7297,2,Graduate,0,Urban,0
+119518,69881,60,1,12,3084,4,Not Graduate,0,Semiurban,1
+119835,31289,36,1,15,30329,3,Graduate,0,Urban,1
+48016,8389,36,1,14,11110,3,Not Graduate,0,Semiurban,1
+43960,30683,24,1,9,731,0,Not Graduate,0,Urban,1
+53591,18629,36,1,13,1129,4,Graduate,0,Urban,1
+102848,66550,12,1,9,28022,0,Graduate,0,Semiurban,1
+123333,29826,48,1,13,1605,4,Graduate,0,Semiurban,1
+131732,31630,12,1,8,11970,0,Graduate,0,Rural,1
+134821,51163,60,1,13,43705,1,Not Graduate,0,Rural,1
+87641,71435,48,1,2,44130,2,Graduate,0,Rural,1
+56395,16653,36,1,19,29265,2,Graduate,0,Semiurban,1
+131276,32961,60,1,15,32330,3,Graduate,0,Semiurban,1
+149695,79137,48,1,1,2933,1,Graduate,0,Urban,1
+42700,38662,36,1,9,15187,2,Graduate,0,Rural,1
+54620,61446,12,1,2,25791,3,Not Graduate,0,Urban,0
+123214,26288,48,0,10,24900,1,Not Graduate,0,Urban,1
+148148,41877,36,1,10,5074,2,Graduate,0,Urban,1
+40559,20313,12,1,12,46805,0,Graduate,0,Urban,1
+113045,77715,60,1,6,26426,4,Not Graduate,1,Rural,1
+113396,15326,60,1,16,39867,1,Graduate,0,Urban,1
+81642,6560,60,1,1,893,3,Not Graduate,1,Semiurban,1
+96539,31745,60,1,11,34158,1,Not Graduate,0,Semiurban,1
+41732,36890,24,1,9,19773,3,Graduate,1,Semiurban,1
+148675,25022,48,1,17,4239,1,Not Graduate,0,Rural,1
+111362,57579,48,1,10,20863,3,Graduate,0,Urban,1
+50354,75316,24,1,15,3432,2,Graduate,0,Rural,1
+33843,33380,36,1,16,35139,0,Not Graduate,0,Urban,0
+130008,7356,36,1,18,1515,2,Not Graduate,1,Rural,1
+134065,75326,60,1,17,31670,0,Graduate,0,Rural,1
+91726,25049,12,0,2,48674,2,Not Graduate,0,Urban,0
+37640,21082,36,1,15,39094,2,Graduate,0,Rural,1
+72528,5661,12,0,5,14605,1,Not Graduate,0,Urban,1
+58413,42412,48,1,11,5586,4,Not Graduate,1,Semiurban,1
+148142,7920,12,0,10,35685,3,Graduate,0,Semiurban,1
+72638,65315,48,0,14,48669,3,Graduate,0,Semiurban,0
+72736,13946,24,1,14,31186,3,Graduate,0,Rural,1
+127892,50500,24,1,15,26928,0,Not Graduate,1,Semiurban,1
+130133,21309,60,1,9,32728,3,Graduate,0,Urban,1
+126357,60230,36,1,11,17551,3,Graduate,0,Semiurban,1
+88866,35027,60,1,12,21493,1,Not Graduate,0,Semiurban,1
+39087,77541,48,1,3,20711,2,Not Graduate,0,Rural,0
+61430,64321,60,1,6,20039,3,Graduate,0,Urban,1
+44504,5956,12,1,1,36561,4,Graduate,1,Rural,0
+27114,79131,48,1,14,9947,3,Graduate,0,Rural,1
+98859,52908,24,1,7,32335,0,Graduate,1,Urban,1
+119657,30963,36,1,6,15859,0,Not Graduate,0,Rural,1
+30975,44443,48,1,14,23122,0,Not Graduate,0,Urban,0
+31023,44063,48,1,13,1577,3,Graduate,1,Semiurban,1
+41447,9703,12,1,7,42256,1,Graduate,0,Urban,1
+110469,70128,36,1,11,28350,4,Graduate,0,Urban,1
+145899,77099,24,1,12,41932,3,Not Graduate,0,Urban,1
+43959,30849,48,1,10,33798,1,Graduate,0,Rural,1
+86203,36860,48,1,16,31898,1,Graduate,0,Urban,1
+139156,36585,12,1,16,15881,3,Not Graduate,0,Urban,1
+49703,27015,60,1,3,10785,3,Not Graduate,1,Urban,1
+29337,48585,24,1,7,6691,1,Graduate,1,Semiurban,1
+66427,31958,36,1,4,17297,1,Graduate,0,Urban,1
+141507,31017,48,1,15,6358,1,Not Graduate,1,Rural,1
+81529,50350,48,1,3,19581,3,Graduate,1,Urban,1
+122023,17201,24,1,14,1462,1,Graduate,0,Urban,1
+104665,34426,60,1,11,15511,0,Not Graduate,0,Semiurban,1
+125787,22778,48,0,4,10570,3,Not Graduate,0,Urban,1
+51921,50241,24,1,15,48665,0,Not Graduate,0,Rural,1
+53307,47229,12,1,13,44414,2,Graduate,0,Urban,1
+47355,53364,60,1,9,15474,3,Not Graduate,1,Rural,1
+123268,62056,36,1,6,7037,2,Not Graduate,0,Semiurban,1
+147016,32490,48,1,12,28129,1,Graduate,0,Urban,1
+24835,24975,24,1,19,42267,1,Graduate,0,Semiurban,1
+40159,31723,12,1,4,13386,4,Not Graduate,0,Urban,1
+124346,28279,36,0,2,6221,1,Not Graduate,0,Rural,0
+67605,16561,24,1,14,23474,2,Graduate,0,Semiurban,1
+141790,71061,24,1,3,40537,1,Graduate,0,Urban,1
+125616,54153,36,1,14,49839,3,Not Graduate,0,Rural,1
+58088,38142,12,1,13,47124,1,Not Graduate,0,Semiurban,1
